@@ -37,10 +37,10 @@ I like to play games — PC games, mobile games, or even real-life games. My dre
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Backend-20%25-0088CC?style=for-the-badge" height="60" style="margin:8px;border-radius:10px;"/>
-<img src="https://img.shields.io/badge/Databases-12%25-DB7B2B?style=for-the-badge" height="60" style="margin:8px;border-radius:10px;"/>
-<img src="https://img.shields.io/badge/Node.js-18%25-339933?style=for-the-badge" height="60" style="margin:8px;border-radius:10px;"/>
-<img src="https://img.shields.io/badge/Git-10%25-F05032?style=for-the-badge" height="60" style="margin:8px;border-radius:10px;"/>
+<img src="https://img.shields.io/badge/-Backend-0088CC?style=for-the-badge&logo=backendless&logoColor=white" height="60" style="margin:8px;border-radius:10px;"/>
+<img src="https://img.shields.io/badge/-Databases-DB7B2B?style=for-the-badge&logo=mysql&logoColor=white" height="60" style="margin:8px;border-radius:10px;"/>
+<img src="https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" height="60" style="margin:8px;border-radius:10px;"/>
+<img src="https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="60" style="margin:8px;border-radius:10px;"/>
 
 </div>
 
@@ -52,24 +52,27 @@ I like to play games — PC games, mobile games, or even real-life games. My dre
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-30%25-3776AB?style=for-the-badge&logo=python&logoColor=white" height="60" style="margin:8px;border-radius:10px;"/>
-<img src="https://img.shields.io/badge/C%2B%2B-25%25-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" height="60" style="margin:8px;border-radius:10px;"/>
-<img src="https://img.shields.io/badge/JavaScript-20%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="60" style="margin:8px;border-radius:10px;"/>
+<img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="60" style="margin:8px;border-radius:10px;"/>
+<img src="https://img.shields.io/badge/-C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" height="60" style="margin:8px;border-radius:10px;"/>
+<img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="60" style="margin:8px;border-radius:10px;"/>
 
 </div>
 
 > All three are *learning* — beginner levels and actively practicing.
 
+---
+
 ## 🎧 Fun Stack
 
 <div align="center">
 
-<img alt="BGMI" src="https://img.shields.io/badge/BGMI-Playing-orange?style=for-the-badge" height="60" style="margin:8px;border-radius:10px;" />
-<img alt="Spotify" src="https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" height="60" style="margin:8px;border-radius:10px;" />
-<img alt="Valorant" src="https://img.shields.io/badge/Valorant-Competitive-red?style=for-the-badge" height="60" style="margin:8px;border-radius:10px;" />
-<img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="60" style="margin:8px;border-radius:10px;" />
+<img alt="BGMI" src="https://img.shields.io/badge/-BGMI-orange?style=for-the-badge" height="60" style="margin:8px;border-radius:10px;" />
+<img alt="Spotify" src="https://img.shields.io/badge/-Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" height="60" style="margin:8px;border-radius:10px;" />
+<img alt="Valorant" src="https://img.shields.io/badge/-Valorant-red?style=for-the-badge" height="60" style="margin:8px;border-radius:10px;" />
+<img alt="YouTube" src="https://img.shields.io/badge/-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="60" style="margin:8px;border-radius:10px;" />
 
 </div>
+
 
 ## 🎯 Current Focus
 

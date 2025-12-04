@@ -2,15 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=700\&size=36\&pause=700\&color=00D9FF\&center=true\&vCenter=true\&width=1000\&lines=Student+Developer;C%2B%2B+Learner;Math+%26+Logic;Automation+Tinkerer;Always+Curious)](https://git.io/typing-svg)
-
-</div>
-
-<div align="center">
-
-<!-- different cool GIF -->
-
-<img src="https://user-images.githubusercontent.com/22107794/139580686-887df369-edb8-4bc8-b607-4fbf6d7e4866.gif" width="800" style="border-radius:14px;box-shadow:0 14px 40px rgba(2,6,23,0.6)"/>
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=700\&size=32\&pause=800\&color=00D9FF\&center=true\&vCenter=true\&width=1000\&lines=Beginner+Coder;Starting+My+Tech+Journey;Learning+Step+by+Step;Curious+About+Everything)](https://git.io/typing-svg)
 
 </div>
 
@@ -18,74 +10,67 @@
 
 ## 🚀 About Me
 
-I am **AKARSHIT**.
+I'm **Akarshit**, a total beginner in coding.
+Right now, I’m exploring how things work in tech — no expertise yet, just learning at my own pace.
 
-I like to play games — PC games, mobile games, or even real-life games. My dream is to get a BMW and go on late-night bike rides. I'm just getting started with coding and excited to become a backend developer.
+Outside computers, I love:
 
----
-
-## ✨ Quick Truths
-
-* 🎮 Gamer at heart — I play everything.
-* 🏍️ Night rider vibes — love late-night bike rides and long drives.
-* 🔧 Aspiring backend dev — currently learning the basics.
-* 🌱 Very new here — beginner, curious, and eager to learn.
+* Playing games (mobile + PC)
+* Riding bikes at night
+* Vibing to music and chilling
 
 ---
 
-## 🛠️ Skillset (newbie levels)
+## ✨ What I'm Doing Right Now
+
+* Learning **how to code from scratch**
+* Understanding **basic programming concepts**
+* Trying small beginner exercises
+* Slowly getting comfortable with GitHub
+
+I’m not a developer yet — I’m just getting started.
+
+---
+
+## 🛠️ My Current Skills (Beginner Level)
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/-Backend-0088CC?style=for-the-badge&logo=backendless&logoColor=white" height="60" style="margin:8px;border-radius:10px;"/>
-<img src="https://img.shields.io/badge/-Databases-DB7B2B?style=for-the-badge&logo=mysql&logoColor=white" height="60" style="margin:8px;border-radius:10px;"/>
-<img src="https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" height="60" style="margin:8px;border-radius:10px;"/>
-<img src="https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="60" style="margin:8px;border-radius:10px;"/>
+<img src="https://img.shields.io/badge/-Learning%20Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="55" />
+<img src="https://img.shields.io/badge/-Learning%20C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" height="55" />
+<img src="https://img.shields.io/badge/-Basics%20of%20Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="55" />
 
 </div>
 
-> **Note:** these are beginner levels — learning fast and improving every day.
+> Still learning — nothing advanced yet.
 
 ---
 
-## 🧰 Coding Stack
+## 🎧 Fun Stuff I Like
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="60" style="margin:8px;border-radius:10px;"/>
-<img src="https://img.shields.io/badge/-C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" height="60" style="margin:8px;border-radius:10px;"/>
-<img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="60" style="margin:8px;border-radius:10px;"/>
+<img alt="BGMI" src="https://img.shields.io/badge/-BGMI-orange?style=for-the-badge" height="55" />
+<img alt="Spotify" src="https://img.shields.io/badge/-Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" height="55" />
+<img alt="Valorant" src="https://img.shields.io/badge/-Valorant-red?style=for-the-badge" height="55" />
+<img alt="YouTube" src="https://img.shields.io/badge/-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="55" />
 
 </div>
-
-> All three are *learning* — beginner levels and actively practicing.
 
 ---
-
-## 🎧 Fun Stack
-
-<div align="center">
-
-<img alt="BGMI" src="https://img.shields.io/badge/-BGMI-orange?style=for-the-badge" height="60" style="margin:8px;border-radius:10px;" />
-<img alt="Spotify" src="https://img.shields.io/badge/-Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" height="60" style="margin:8px;border-radius:10px;" />
-<img alt="Valorant" src="https://img.shields.io/badge/-Valorant-red?style=for-the-badge" height="60" style="margin:8px;border-radius:10px;" />
-<img alt="YouTube" src="https://img.shields.io/badge/-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="60" style="margin:8px;border-radius:10px;" />
-
-</div>
-
 
 ## 🎯 Current Focus
 
-* Learning backend fundamentals (HTTP, REST, APIs)
-* Playing with Node.js / Express and basic routing
-* Understanding simple databases (SQL & NoSQL basics)
-* Building tiny projects to practice (no repos yet)
+* Building confidence in coding basics
+* Practicing small exercises
+* Learning core logic before real projects
+* Understanding how GitHub works
 
 ---
 
-## 📫 Want to connect?
+## 📫 Connect With Me
 
-I don't have public projects yet, but feel free to reach out — I love talking about games, bikes, and the road to becoming a backend dev.
+I'm still new here, but always open to talk about games, bikes, or my coding journey.
 
 <div align="center">
 
